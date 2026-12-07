@@ -1,1 +1,1 @@
-NroNats Public:fnwlm-1-53-165-138.run.pinggy-free.link:42479:0,NroNats WiFi:192.168.1.63:14445:0,0,0
+NroNats Public:mgiqr-1-53-165-138.run.pinggy-free.link:40013:0,NroNats WiFi:192.168.1.63:14445:0,0,0
