@@ -1,1 +1,1 @@
-NroNats Public:enasd-1-53-101-97.run.pinggy-free.link:35107:0,NroNats WiFi:192.168.1.63:14445:0,0,0
+NroNats Public:agpkw-2402-800-fbc1-202c-8244-2c54-32dc-698f.run.pinggy-free.link:34751:0,NroNats WiFi:192.168.1.63:14445:0,0,0
