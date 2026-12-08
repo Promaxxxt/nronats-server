@@ -1,1 +1,1 @@
-NroNats Public:aqqfs-2405-4802-1846-75d0-7a11-4f1f-9e24-f069.run.pinggy-free.link:40773:0,NroNats WiFi:192.168.1.63:14445:0,0,0
+NroNats Public:casvw-2405-4802-1846-75d0-66ed-febc-6e3e-4c62.run.pinggy-free.link:41793:0,NroNats WiFi:192.168.1.63:14445:0,0,0
