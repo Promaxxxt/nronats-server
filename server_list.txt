@@ -1,1 +1,1 @@
-NroNats Public:nawic-2405-4802-1846-75d0-f1d6-b8fc-6315-5b6b.run.pinggy-free.link:35173:0,NroNats WiFi:192.168.1.63:14445:0,0,0
+NroNats Public:nsybd-2405-4802-1846-75d0-f1d6-b8fc-6315-5b6b.run.pinggy-free.link:44229:0,NroNats WiFi:192.168.1.63:14445:0,0,0
