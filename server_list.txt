@@ -1,1 +1,1 @@
-NroNats Public:hyhnu-2401-d800-113-ccbb-8c2a-6cd5-3607-6b19.run.pinggy-free.link:41327:0,NroNats WiFi:192.168.1.63:14445:0,0,0
+NroNats Public:mcuoe-2401-d800-113-ccbb-8c2a-6cd5-3607-6b19.run.pinggy-free.link:44563:0,NroNats WiFi:192.168.1.63:14445:0,0,0
