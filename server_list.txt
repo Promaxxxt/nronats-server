@@ -1,1 +1,1 @@
-NroNats Public:qkvtk-1-53-158-150.run.pinggy-free.link:40481:0,NroNats WiFi:192.168.1.63:14445:0,0,0
+NroNats Public:zvpzt-2405-4802-1846-75d0-e49e-f498-4e25-809f.run.pinggy-free.link:33499:0,NroNats WiFi:192.168.1.63:14445:0,0,0
