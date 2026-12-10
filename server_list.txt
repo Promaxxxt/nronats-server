@@ -1,1 +1,1 @@
-NroNats Public:cujoh-2405-4802-17c8-e040-243e-ad81-453a-c8ce.run.pinggy-free.link:32795:0,NroNats WiFi:192.168.1.63:14445:0,0,0
+NroNats Public:mqshb-2405-4802-17c8-e040-243e-ad81-453a-c8ce.run.pinggy-free.link:41381:0,NroNats WiFi:192.168.1.63:14445:0,0,0
